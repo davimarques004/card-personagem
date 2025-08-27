@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #3f3f3f;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 80%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.card {
+  width: 30%;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 15px 15px 20px black;
+  cursor: pointer;
+}
+
+.card:hover {
+  scale: 1.05;
+}
+
+.img {
+  width: 100%;
+  height: 300px;
+  background-size: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+#card-1 {
+  background-image: url("assets/tajiro.webp");
+}
+
+#card-2 {
+  background-image: url("assets/nezuko.jpg");
+}
+
+#card-3 {
+  background-image: url("assets/zenitsu.jpg");
+}
+
+.container-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.container-content h2 {
+  color: #0098cb;
+  font-size: 30px;
+}
+
+.container-content p {
+  text-align: justify;
+}
+
+button {
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+#btn-1 {
+  background-color: #0098cb;
+}
+
+#btn-2 {
+  background-color: #cb00a2;
+}
+
+#btn-3 {
+  background-color: #ffb700;
+}
+
+#titulo-1 {
+  color: #0098cb;
+}
+
+#titulo-2 {
+  color: #cb00a2;
+}
+
+#titulo-3 {
+  color: #ffb700;
+}
+
+@media (max-width: 2560px) {
+  .container {
+    width: 60%;
+  }
+  
+}
+
+@media (max-width: 920px) {
+
+  .container {
+    width: 80%;
+  }
+}
+
+@media (max-width: 450px) {
+  .container {
+    width: 80%;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 0;
+    gap: 40px;
+  }
+
+  .card {
+    width: 80%;
+  }
+}
